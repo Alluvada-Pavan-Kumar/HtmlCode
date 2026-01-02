@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+       .Class1{
+        border: 2px solid;
+        height: 800px;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+       } 
+      .child{
+        border: 2px solid;
+        width: 100px;
+        height: 200px;
+        position: relative;
+        overflow: hidden;
+      }
+     .child img{
+        width: 100%;
+        height: 100%;
+    object-fit:cover;
+      }
+.text{
+    text-transform: uppercase;
+   position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  opacity: 0;             /* initially hide */
+  transition: 0.4s;
+  background-color:black;
+  object-fit: cover;
+}
+.text p{
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ⭐ hover effect */
+.child:hover .text{
+  opacity: 1;
+  padding: 20px;
+}
+    </Style>
+</head>
+<body>
+    <div class="Class1">
+    <div class="child"><img src="https://m.media-amazon.com/images/I/91pSEiHmV3L._AC_UF894,1000_QL80_.jpg" alt="">
+     <div class="text"> <p> prabash</p></div>
+    </div> 
+    <div class="child"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCJLnK2qBPO3UQ3y-P7QItrinEoX1L8x8eN1VjUDU_iE4VjdbjK2qJIWvwgNe3D8TSoNmLEFg5Hap-AkChnJ45kxiQhMMMJnUK4V1Wiw&s=10" alt="">
+     <div class="text"><p>pavan kalyan </p></div></div> 
+    <div class="child"><img src="https://upload.wikimedia.org/wikipedia/commons/0/09/Allu_Arjun_at_Pushpa_2_The_Rule_meet.jpg" alt=""> <div class="text"><p> Allu Arjun</p></div></div> 
+    <div class="child"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn1w2Vpgn25T79j8Vb4bikIrafpOvgf2SgFhqEKTQT0ebBEtWxNiUATuZFrNKNMS49J7nJ&s=10" alt="">
+     <div class="text"> <p>vijay devarakonda</p></div></div> 
+   </div>
+    
+</body>
+</html>

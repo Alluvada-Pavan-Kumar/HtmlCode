@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        .container{
+            border: 2px solid;
+            height: 800px;
+            margin: 400px;
+        }
+        .parent1{
+            display: flex;
+            gap: 50px;
+        }
+        .child{
+            border: 2px solid;
+            width: 200px;
+            height: 300px;
+            overflow: hidden;
+            
+        }
+        .parent2{
+            display: flex;
+            gap: 50px;
+            margin-top: 100px;
+        }
+        .child img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+        /* .child:hover{
+            border-color: green; */
+               
+        /* }
+        .child:hover img{
+            opacity: 0.5;
+        }
+        .child p{
+            text-align: center;
+            margin-top: 70px;
+        } */
+         .child{
+  position: relative;
+}
+
+.child p{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  margin: 0;
+  padding: 10px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+}
+
+.child:hover p{
+  background-color: green;
+}
+    </Style>
+</head>
+<body>
+    <div class="container">
+        <div class="parent1">
+            <div class="child child11"><img src="https://tse4.mm.bing.net/th/id/OIP.q9bhBqa49GDfcpLgVfIjTQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+              <p>Bullet Bike</p>
+            </div>
+            <div class="child child12"><img src="https://tse2.mm.bing.net/th/id/OIP.D01QV1aHjxJIVXhOkBq8vwHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+             <p>NS200</p>
+            </div>
+            <div class="child child13"><img src="https://cdpcdn.dx1app.com/products/USA/YA/2025/MC/SUPERSPORT/YZF-R3/50/LUNAR_WHITE_-_NEBULA_BLUE/2000000001.jpg">
+            <p>Yamaha</p></div>
+        </div>
+        <div class="parent2">
+             <div class="child child21"><img src="https://www.thedrive.com/wp-content/uploads/2024/10/tgI7q.jpg?w=2048&h=1152">
+            <p>BMW</p>
+            </div>
+            <div class="child child22"><img src="https://www.biglive.com/featured/2025/10/2025-10-06/mahindra-thar-roxx-on-road-price-1759739678.webp">
+                <p>Thar</p>
+            </div>
+            <div class="child child23">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.3pxwhBADS4-pbcr3BnI64QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3">
+                <p>Benz</p>
+            </div>
+        </div>
+    </div>
+   
+</body>
+</html>
